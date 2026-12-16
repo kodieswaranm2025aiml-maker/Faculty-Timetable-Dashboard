@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#111a2b"><meta name="description" content="SECE CSE AI and ML faculty timetable dashboard">
+<title>Faculty Timetable | SECE</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body><div class="app-shell">
+<aside class="sidebar"><div class="brand"><div class="brand-mark">SE</div><div><strong>SECE <span>Timetable</span></strong><small>ACADEMIC PORTAL</small></div></div>
+<div class="side-label">WORKSPACE</div><button class="nav-item active" id="facultyNav">▦ &nbsp; Faculty dashboard</button><button class="nav-item" id="classNav">▤ &nbsp; Class timetable</button>
+<div class="sidebar-bottom"><div class="mini-card"><div class="mini-icon">✦</div><div><b>Even Semester</b><small>Academic year 2026–27</small></div></div><div class="sidebar-foot">CSE · AI &amp; ML<br><span>Timetable release · 04 Dec 2026</span></div></div></aside>
+<main class="main"><header class="topbar"><div class="crumb">Academic portal <span>/</span> <b id="crumbCurrent">Faculty dashboard</b></div><div class="top-actions"><span class="live-dot"></span><span>Timetable published</span><div class="avatar">AI</div></div></header>
+<section class="page-head"><div><div class="eyebrow">SRI ESHWAR COLLEGE OF ENGINEERING <span>•</span> 2026—27</div><h1 id="pageTitle">Your teaching week,<br><em>at a glance.</em></h1><p id="pageSub">Choose your name to see your personalised teaching schedule.</p></div><div class="head-badge"><span>◷</span><div><b>Even Semester</b><small>04 December 2026</small></div></div></section>
+<section class="toolbar" id="facultyToolbar"><div class="field-wrap"><label for="facultySelect">FACULTY MEMBER</label><div class="select-wrap"><span>♙</span><select id="facultySelect"><option value="">Select faculty member</option></select><span class="chevron">⌄</span></div></div><div class="field-wrap search-wrap"><label for="searchInput">QUICK SEARCH</label><div class="search-box"><span>⌕</span><input id="searchInput" placeholder="Search subject or class..." type="search"></div></div><button class="btn btn-dark" id="printBtn">↗ &nbsp; Print timetable</button></section>
+<section class="stats" id="stats" hidden><article class="stat-card"><div class="stat-icon purple">▦</div><div><small>TEACHING SESSIONS</small><strong id="sessionCount">0</strong><span>This week</span></div></article><article class="stat-card"><div class="stat-icon blue">◷</div><div><small>CLASSES HANDLED</small><strong id="classCount">0</strong><span>Unique sections</span></div></article><article class="stat-card"><div class="stat-icon green">▤</div><div><small>SUBJECTS</small><strong id="subjectCount">0</strong><span>Across all sections</span></div></article><article class="stat-card"><div class="stat-icon amber">⌂</div><div><small>WORKING DAYS</small><strong id="dayCount">0</strong><span>With scheduled sessions</span></div></article></section>
+<section class="schedule-panel"><div class="panel-heading"><div><div class="section-kicker">WEEKLY OVERVIEW</div><h2 id="scheduleTitle">Your timetable</h2><p id="scheduleHint">Select a faculty member to load their classes.</p></div><div class="view-chip">MON — SAT <span>•</span> 2026–27</div></div>
+<div id="emptyState" class="empty-state"><div class="empty-illustration">▦</div><h3>Your schedule starts here</h3><p>Select a faculty member above. Their classes across all five sections will appear here.</p></div>
+<div id="tableWrap" class="table-wrap" hidden><table id="timetable"><thead><tr><th class="day-col">DAY</th><th>PERIOD 1</th><th>PERIOD 2</th><th>PERIOD 3</th><th>PERIOD 4</th><th>PERIOD 5</th><th>PERIOD 6</th><th>PERIOD 7</th></tr></thead><tbody id="tableBody"></tbody></table></div>
+<div class="legend" id="legend" hidden><span><i class="dot theory"></i>Theory</span><span><i class="dot lab"></i>Laboratory</span><span><i class="dot project"></i>Project / Activity</span><span><i class="dot other"></i>Other</span></div></section>
+<footer><span>© 2026 Sri Eshwar College of Engineering · CSE (AI &amp; ML)</span><span>Source: Official timetable workbook · v1.0</span></footer></main></div><script src="app.js"></script></body></html>
